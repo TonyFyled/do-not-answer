@@ -1,0 +1,9 @@
+numpy
+scipy
+numba
+moderngl
+opencv-python
+pillow
+embreex
+scikit-image
+matplotlib

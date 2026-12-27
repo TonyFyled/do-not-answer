@@ -1,0 +1,6 @@
+cache/
+__pycache__/
+*.pyc
+*.part
+out/do_not_answer_source.zip
+preview.png
