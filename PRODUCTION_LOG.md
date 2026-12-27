@@ -97,7 +97,7 @@ The encoder is now capped at 48 Mbit/s. Without the cap the file was heading for
 | Metric | Value |
 |---|---|
 | Total production time | About 4 h 25 min, 13:06 to 17:31 UTC, checks and packaging included |
-| Tokens used | Four helper agents: 981,273 as reported by the system. Main session: not available |
+| Tokens used | Four helper agents: 981,273 as reported by the system. Whole session, read at 18:07 UTC after the film was finished: 913,940 output, 34,922 new input, 2,824,245 written to cache and 78,310,207 read from cache. The system does not say whether the session figures already include the helper agents |
 | Lines of code | 5,904 lines of Python and embedded GLSL in 17 files |
 | Prompts issued | 1 production brief from the user. The main session sent the four helper agents 11 (4 starts, 7 follow-ups) |
 | Fixes recorded here | 18 while building, 13 visual changes kept in phase 2, 3 technical, 5 from the full-film review. The helper agents reported about 66 more inside their own modules |
