@@ -16,10 +16,20 @@ Every wall, window, ripple, footstep and whisper comes from the code in this rep
 | File | What it is |
 |---|---|
 | `out/do_not_answer_final_small.mp4` | The film, 1920x1080 at 60 fps, compressed to fit GitHub's normal file limit. Start here |
-| `out/do_not_answer_final.mp4` | The full-quality film, 177 MB, stored with Git LFS |
+| `out/full_quality/` | The full-quality film, 177 MB, split in two because GitHub refuses files over 100 MB |
 | `out/do_not_answer_rough_cut.mp4` | The first complete version, 960x540 at 60 fps |
 
 Wear headphones.
+
+To put the full-quality film back together on Mac or Linux:
+
+    cat out/full_quality/do_not_answer_final.mp4.part1 out/full_quality/do_not_answer_final.mp4.part2 > do_not_answer_final.mp4
+
+On Windows, in Command Prompt:
+
+    copy /b out\full_quality\do_not_answer_final.mp4.part1+out\full_quality\do_not_answer_final.mp4.part2 do_not_answer_final.mp4
+
+SHA-256 of the joined file: `b9a731c7cdbe83a0b66ee86e2ffed6b71282a98e50893dabfaabebac54c05e87`
 
 ## How it works
 
