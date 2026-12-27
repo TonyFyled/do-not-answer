@@ -1,0 +1,6 @@
+water shot 2: 20.7 s, peak |h| 31.5 mm
+water shot 3: 16.7 s, peak |h| 33.5 mm
+water shot 4: 16.5 s, peak |h| 47.8 mm
+water shot 5: 19.4 s, peak |h| 125.5 mm
+water total 73.3 s
+13:53:27

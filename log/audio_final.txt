@@ -1,0 +1,24 @@
+  ambience    1.2s  peak  -15.7 dB
+  drone       3.1s  peak    2.9 dB
+  held        1.9s  peak  -12.6 dB
+  drips       0.4s  peak   -8.7 dB
+  wading      2.2s  peak    2.5 dB
+  cloth       0.5s  peak   -5.3 dB
+  lantern     0.6s  peak  -11.1 dB
+  breath      0.6s  peak   -1.4 dB
+  metal       0.6s  peak  -12.0 dB
+  impact      0.4s  peak    2.3 dB
+  samples: 1440000
+  exact: True
+  channels: 2
+  finite: True
+  true_peak_db: -3.1
+  lufs: -20.0
+  silence_after_black: True
+  whisper_peak_db: -10.0
+  tail_silent: True
+  per_shot: {1: {'lufs': -33.0, 'peak': -15.1}, 2: {'lufs': -25.8, 'peak': -11.4}, 3: {'lufs': -24.1, 'peak': -9.2}, 4: {'lufs': -18.3, 'peak': -3.1}, 5: {'lufs': -16.1, 'peak': -3.2}}
+  windows: {'12.5-15.2': -22.1, '16.0-17.0': -35.0, '17.0-18.0': -30.2, '20-21': -19.4, '21.3-22.8': -16.8, '25.2-26.2': -17.3, '26.2-26.9': -11.9, '27.15-27.85': -27.5, '27.88-28.35': -15.0, '28.95-29.9': -18.9}
+  events: cache/events.json
+  gain_db: -7.888038723111093
+audio.render: /home/user/do_not_answer/out/soundtrack.wav  (14.5s, events: cache/events.json)
